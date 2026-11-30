@@ -87,7 +87,7 @@ Average win +$0.47 (+2.3%) vs average loss −$6.54 (−8.3%): the process goal 
 **Rules:** lesson 7 (only invest settled money) came from this week's reversal. Nothing else to judge until the account has money again.
 
 ## Weekly review: 2026-11-23 to 11-27
-**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY −0.9%, SMH −5.2%. This week alone: SPY +5.6%, SMH +9.9%. These are 1:00 PM last trades from Friday's half day; the official closes were not yet posted.
+**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY −0.9%, SMH −5.2%. This week alone: SPY +5.6%, SMH +10.0% (official 11-27 closes $728.32 and $440.06).
 
 **Closed trades:** none.
 
