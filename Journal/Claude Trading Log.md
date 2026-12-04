@@ -98,3 +98,15 @@ Average win +$0.47 (+2.3%) vs average loss −$6.54 (−8.3%): the process goal 
 - Fri: the holiday session ended on its highs, led by chips (SMH +4.1%). NVDA lagged on a report that Chinese firms installed its Blackwell chips.
 
 **Rules:** nothing to judge with no money. Next week: Huang's Senate testimony (12-03) and the run-up to the FOMC decision (12-08/09).
+
+## Weekly review: 2026-11-30 to 12-04
+**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY −1.0%, SMH −5.0%. This week alone: SPY 0.0%, SMH +0.2%. These use Friday's 4 PM last trades ($728.14 and $440.79) because the official closes weren't posted yet; check them Monday.
+
+**Closed trades:** none.
+
+**The week:** flat for the index, but a round trip for chips.
+- Mon–Wed: Huang's closed-door House testimony (he admitted chips were diverted to China). The 10-year yield passed 5%. Reports said Chinese tech firms are moving budgets away from Nvidia. Buffett died on 12-02.
+- Thu: SMH rose 3.0% during Huang's public Senate testimony, as investors separated the sector from Nvidia's governance troubles.
+- Fri: the reversal. The WSJ reported that OpenAI is behind its Q4 revenue goal, then Semafor reported that Nvidia will delay its 10-Q (due today). NVDA fell 7.9% (to $135 after hours), SMH 6.0%, QQQ 2.6%, SPY 1.5%. November payrolls fell 6,000 against +86k expected; Treasuries rallied and bets on Fed hikes eased, but that didn't lift stocks. Nasdaq confirmed Anthropic for the Nasdaq-100.
+
+**Rules:** the no-Anthropic rule was clarified for index funds (Playbook, 12-04). Nothing else to judge with no money. Next week: whether Nvidia files its 10-Q or a late-filing notice (NT 10-Q), and the FOMC decision (12-08/09).
