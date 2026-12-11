@@ -110,3 +110,17 @@ Average win +$0.47 (+2.3%) vs average loss −$6.54 (−8.3%): the process goal 
 - Fri: the reversal. The WSJ reported that OpenAI is behind its Q4 revenue goal, then Semafor reported that Nvidia will delay its 10-Q (due today). NVDA fell 7.8% (to $135 after hours), SMH 6.0%, QQQ 2.6%, SPY 1.5%. November payrolls fell 6,000 against +86k expected; Treasuries rallied and bets on Fed hikes eased, but that didn't lift stocks. Nasdaq confirmed Anthropic for the Nasdaq-100.
 
 **Rules:** the no-Anthropic rule was clarified for index funds (Playbook, 12-04). Nothing else to judge with no money. Next week: whether Nvidia files its 10-Q or a late-filing notice (NT 10-Q), and the FOMC decision (12-08/09).
+
+## Weekly review: 2026-12-07 to 12-11
+**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY −4.1%, SMH −7.9%. This week alone: SPY −3.1%, SMH −3.1% (Friday 4 PM prices $705.37 and $427.08; the official 12-11 closes weren't published yet, so check them Monday).
+
+**Closed trades:** none.
+
+**The week:** the Fed hiked, and a sell-off in AI stocks peaked on Thursday.
+- Mon: chips sold off (SMH −4.0%, SPY −1.0%).
+- Tue: the DOJ charged Megaspeed in the Nvidia chip-smuggling case. Synopsys beat. A single-source report said PwC may resign as Nvidia's auditor.
+- Wed: the FOMC hiked 25 bp, unanimously, to 4.00–4.25% and signaled more hikes in 2027. Micron rose 11%, SMH 3.0%. Broadcom beat; Adobe guided low. Nvidia cut Huang's salary to $1.
+- Thu: the worst day in weeks (SPY −2.9%, SMH −5.1%, NVDA −5.5%). Nvidia's late 10-Q flagged possible fines and China risk. November CPI was 3.7% a year (−0.1% for the month). Nscale paused its $45B Anthropic data center for lack of financing, and Goldman warned AI stocks could fall another 8–10%. Huang apologized to the House Intelligence Committee and said Nvidia will rent, not sell, its next-gen chips abroad.
+- Fri: a partial bounce led by Broadcom (+8.7%) and Micron (+6.6%), with SMH +3.3%. Nvidia's customers kept falling: Dell −9.0%, RH −22.7% after its earnings miss. Fed governors Cook and Waller named AI lending as a top financial-stability risk. The Senate's stopgap vote slipped late into the day ahead of the midnight shutdown deadline. A single-source report that CrowdStrike would buy Zscaler went unconfirmed: ZS was flat.
+
+**Rules:** nothing to judge with no money. Bigdata.com ran out of credits this week, so all news came from Newsflash. Next week: Oracle earnings (12-14 pm), PPI, the G20 summit in Miami, Lennar (12-16 pm), Micron, Nike and Accenture (12-17), and a senator's 12-18 deadline for Nvidia to confirm it is preserving documents.
