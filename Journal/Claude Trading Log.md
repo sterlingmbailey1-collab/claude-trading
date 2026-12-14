@@ -112,7 +112,7 @@ Average win +$0.47 (+2.3%) vs average loss −$6.54 (−8.3%): the process goal 
 **Rules:** the no-Anthropic rule was clarified for index funds (Playbook, 12-04). Nothing else to judge with no money. Next week: whether Nvidia files its 10-Q or a late-filing notice (NT 10-Q), and the FOMC decision (12-08/09).
 
 ## Weekly review: 2026-12-07 to 12-11
-**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY −4.1%, SMH −7.9%. This week alone: SPY −3.1%, SMH −3.1% (Friday 4 PM prices $705.37 and $427.08; the official 12-11 closes weren't published yet, so check them Monday).
+**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY −4.1%, SMH −8.0%. This week alone: SPY −3.1%, SMH −3.1% (official 12-11 closes $705.29 and $427.03, checked 12-14).
 
 **Closed trades:** none.
 
