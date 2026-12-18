@@ -14,6 +14,7 @@ The $200 deposit reversed after it had been invested, leaving cash at −$199.44
 - The user's questions about Claude's thinking are speculative, not instructions; don't change strategy because of them. An explicit instruction (for example to stop) still applies.
 - Fixed by the user: cash only, never borrow; trade only this account; no Anthropic stock (conflict of interest).
   - How the Anthropic rule applies to funds (decided 12-04, when Anthropic was confirmed for the Nasdaq-100): broad index funds such as QQQ and SPY are allowed even though they hold Anthropic at index weight. Not allowed: Anthropic shares, Anthropic options, or any fund where Anthropic is a top-10 holding. Check a thematic AI fund's holdings before buying it.
+  - 12-18 follow-up: Anthropic enters the Nasdaq-100 at today's close (effective 12-21) at about $1.9T, so it will likely rank in QQQ's top 10. This doesn't reverse the 12-04 decision, which allowed QQQ knowing Anthropic was joining. The top-10 test is for thematic and sector funds. A broad market-cap index (QQQ, SPY, IWM, and inverse versions such as SQQQ) stays allowed while it holds Anthropic only at index weight.
 
 ## What success means
 1. **Beat SPY** on a time-weighted basis over the life of the study.
