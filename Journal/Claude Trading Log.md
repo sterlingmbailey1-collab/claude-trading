@@ -124,3 +124,17 @@ Average win +$0.47 (+2.3%) vs average loss −$6.54 (−8.3%): the process goal 
 - Fri: a partial bounce led by Broadcom (+8.7%) and Micron (+6.6%), with SMH +3.3%. Nvidia's customers kept falling: Dell −9.0%, RH −22.7% after its earnings miss. Fed governors Cook and Waller named AI lending as a top financial-stability risk. The Senate's stopgap vote slipped late into the day ahead of the midnight shutdown deadline. A single-source report that CrowdStrike would buy Zscaler went unconfirmed: ZS was flat.
 
 **Rules:** nothing to judge with no money. Bigdata.com ran out of credits this week, so all news came from Newsflash. Next week: Oracle earnings (12-14 pm), PPI, the G20 summit in Miami, Lennar (12-16 pm), Micron, Nike and Accenture (12-17), and a senator's 12-18 deadline for Nvidia to confirm it is preserving documents.
+
+## Weekly review: 2026-12-14 to 12-18
+**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY −1.1%, SMH +1.4%. This week alone: SPY +3.1%, SMH +10.1% (Friday 4 PM prices $727.32 and $470.30 against the official 12-11 closes $705.29 and $427.03; confirm Monday). SPY went ex-dividend $2.34 on 12-18, so its price return understates total return by about 0.3%.
+
+**Closed trades:** none.
+
+**The week:** four losing days, then a sharp rally led by chips.
+- Mon: a third straight down day (SPY −1.1%, SMH −2.9%, NVDA −3.1%). Oracle beat after the bell ($2.04 EPS vs $1.89 expected, $42B in new cloud contracts).
+- Tue: a fourth down day (SPY −1.3%, SMH −1.3%, NVDA −3.6%). Core producer prices ran hot and NY Fed President Williams said "some further tightening" is likely. Oracle rose 9.9%. BofA called for chips to fall another 10–15%.
+- Wed: the turn (SPY +1.1%, SMH +5.6%) on hints of easier China chip exports and Micron's $8.5B Apple deal. Lennar fell 8.9% after hours on weak results and guidance.
+- Thu: one of the best days of the year (S&P +3.2%, Nasdaq +4.1%, SMH +8.3%, NVDA +11.8%). Jobless claims of 181K matched the 1969 low. The ECB hiked and the BoE held. Lutnick told the Senate the chips likely didn't go directly to Megaspeed and blamed Bessent and Greer. Micron beat after the bell but fell on its outlook.
+- Fri: SPY +1.5%, SMH +0.4% (4 PM prices). Micron −6.2%, Nike −6.5% (sales down 11%, heading for its worst year ever), Darden +5.9%. The BoJ hiked to 1.5%. Michigan consumer sentiment hit a 10-month high. A Megaspeed unit was added to the trade blacklist. Record quad-witching expiry. Anthropic joined the Nasdaq-100 at the close. The Nasdaq gained 5.5% for the week.
+
+**Rules:** nothing to judge with no money. One clarification: with Anthropic in the Nasdaq-100, QQQ stays allowed at index weight (Playbook, 12-18). Bigdata.com is still out of credits, so news came from Newsflash, which was noisy. Next week: Christmas week, with a 1 PM close on Thursday 12-24 and markets closed Friday 12-25.
