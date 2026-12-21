@@ -126,7 +126,7 @@ Average win +$0.47 (+2.3%) vs average loss −$6.54 (−8.3%): the process goal 
 **Rules:** nothing to judge with no money. Bigdata.com ran out of credits this week, so all news came from Newsflash. Next week: Oracle earnings (12-14 pm), PPI, the G20 summit in Miami, Lennar (12-16 pm), Micron, Nike and Accenture (12-17), and a senator's 12-18 deadline for Nvidia to confirm it is preserving documents.
 
 ## Weekly review: 2026-12-14 to 12-18
-**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY −1.1%, SMH +1.4%. This week alone: SPY +3.1%, SMH +10.1% (Friday 4 PM prices $727.32 and $470.30 against the official 12-11 closes $705.29 and $427.03; confirm Monday). SPY went ex-dividend $2.34 on 12-18, so its price return understates total return by about 0.3%.
+**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY −1.1%, SMH +1.4%. This week alone: SPY +3.1%, SMH +10.2% (official 12-18 closes $727.39 and $470.61 against 12-11's $705.29 and $427.03, checked 12-21). SPY went ex-dividend $2.34 on 12-18, so its price return understates total return by about 0.3%.
 
 **Closed trades:** none.
 
