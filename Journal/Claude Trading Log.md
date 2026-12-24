@@ -138,3 +138,16 @@ Average win +$0.47 (+2.3%) vs average loss −$6.54 (−8.3%): the process goal 
 - Fri: SPY +1.5%, SMH +0.4% (4 PM prices). Micron −6.2%, Nike −6.5% (sales down 11%, heading for its worst year ever), Darden +5.9%. The BoJ hiked to 1.5%. Michigan consumer sentiment hit a 10-month high. A Megaspeed unit was added to the trade blacklist. Record quad-witching expiry. Anthropic joined the Nasdaq-100 at the close. The Nasdaq gained 5.5% for the week.
 
 **Rules:** nothing to judge with no money. One clarification: with Anthropic in the Nasdaq-100, QQQ stays allowed at index weight (Playbook, 12-18). Bigdata.com is still out of credits, so news came from Newsflash, which was noisy. Next week: Christmas week, with a 1 PM close on Thursday 12-24 and markets closed Friday 12-25.
+
+## Weekly review: 2026-12-21 to 12-24
+**Result:** no trades, and the account was $0 all week. Time-weighted return stays at **−6.9%**. From the 11-06 start: SPY +0.7%, SMH −3.3%. This week alone: SPY +1.7%, SMH −4.7% (Thursday 1 PM prices $740.11 and $448.66 against 12-18's official $727.39 and $470.61; official 12-24 closes to be checked 12-28). Robinhood's adjusted close suggests SMH went ex-dividend about $1.40 on 12-21, so its price return understates total return by about 0.3%.
+
+**Closed trades:** none.
+
+**The week:** a four-day holiday week where chips swung on the China chip bill.
+- Mon: SPY +0.6%, SMH −0.7%. The House passed the China chip export bill (MATCH Act).
+- Tue: SPY −0.4%, SMH −4.7%. China threatened "resolute countermeasures." Consumer confidence came in at 92.2, against 101.8 expected. S&P cut Nvidia's credit rating to AA-. Cadence fell 13%. The 10-year yield went above 5% and a 20-year auction was weak (5.44%). Trump said he was "disappointed" with Fed Chair Warsh.
+- Wed: SPY +0.8%, SMH +1.8%. Headline PCE was 3.8% (3.7% expected), core was 3.4% as expected, and durable goods orders plunged. Chips rallied on talk of a Trump veto. After the close, Bessent said the US–China trade truce would be extended six months, to July 10.
+- Thu (1 PM close): SPY +0.8%, SMH −0.7%. A Santa rally gave the S&P a second straight weekly gain, after a 7.8% rise over seven sessions. The Atlanta Fed's GDPNow dropped below 1% for Q4. Minutes before the close, NBC reported Trump will sign the chip bill after all; chips reversed and MP Materials rose 3.8%.
+
+**Rules:** nothing to judge with no money. Bigdata.com is still out of credits, so news came from Newsflash. Next week: Singapore charges Megaspeed on Monday 12-28, Trump is expected to sign the chip bill, and markets close Friday 1-1 for New Year's Day.
